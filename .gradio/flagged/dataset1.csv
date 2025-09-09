@@ -1,0 +1,2 @@
+Area (sq ft),Bedrooms,Bathrooms,Stories,Main Road Access,Guest Room,Basement,Hot Water Heating,Air Conditioning,Parking Spaces,Preferred Area,Furnishing Status,output,timestamp
+1000,3,2,3,yes,no,no,no,yes,2,no,furnished,"Error in prediction: X has 12 features, but RandomForestRegressor is expecting 9 features as input.",2025-09-08 22:48:51.081496
